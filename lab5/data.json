@@ -1,0 +1,49 @@
+
+{
+  "/food-stats": {
+    "get": {
+      "data": [
+        {
+          "id": 1,
+          "period": "Зима",
+          "dry": 6.5,
+          "wet": 90,
+          "treats": 8,
+          "total": 14.5
+        },
+        {
+          "id": 2,
+          "period": "Весна",
+          "dry": 6.0,
+          "wet": 85,
+          "treats": 6,
+          "total": 13.5
+        },
+        {
+          "id": 3,
+          "period": "Лето",
+          "dry": 5.5,
+          "wet": 80,
+          "treats": 5,
+          "total": 12.5
+        },
+        {
+          "id": 4,
+          "period": "Осень",
+          "dry": 7.5,
+          "wet": 100,
+          "treats": 10,
+          "total": 16.5
+        }
+      ]
+    }
+  },
+  "/feedback": {
+    "post": {
+      "data": {
+        "success": true,
+        "message": "Заявка успешно отправлена"
+      }
+    }
+  }
+}
