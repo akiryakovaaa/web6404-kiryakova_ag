@@ -80,11 +80,9 @@ body {
 @keyframes heroAppear {
     0% {
         opacity: 0;
-        transform: translateY(30px) scale(0.95);
     }
     100% {
         opacity: 1;
-        transform: translateY(0) scale(1);
     }
 }
 
@@ -95,7 +93,6 @@ body {
     }
     50% {
         transform: translateY(-12px);
-        text-shadow: 0 12px 30px var(--color-hero-glow);
     }
 }
 
